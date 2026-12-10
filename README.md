@@ -2,7 +2,7 @@
 Materi simulasi kerja kelompok di GitHub
 
 Kami kelompok X dengan anggota:
-1. Anggota 1
+1. [Yuliyanti](https://github.com/yulie30)
 2. Anggota B
 3. Anggota C
 
